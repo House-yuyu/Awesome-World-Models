@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-201-blue?style=flat-square&amp;labelColor=162337&amp;color=2dd4bf" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-202-blue?style=flat-square&amp;labelColor=162337&amp;color=2dd4bf" alt="Paper count"></a>
   <a href="#explore"><img src="https://img.shields.io/badge/collections-11-teal?style=flat-square&amp;labelColor=162337&amp;color=7dd3fc" alt="Collection count"></a>
-  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--11--19-brightgreen?style=flat-square&amp;labelColor=162337&amp;color=a3c9b8" alt="Last catalog update"></a>
+  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--11--23-brightgreen?style=flat-square&amp;labelColor=162337&amp;color=a3c9b8" alt="Last catalog update"></a>
   <a href="https://github.com/House-yuyu/Awesome-World-Models/stargazers"><img src="https://img.shields.io/github/stars/House-yuyu/Awesome-World-Models?style=flat-square&amp;labelColor=162337&amp;color=e8c981" alt="GitHub stars"></a>
 </p>
 
@@ -38,7 +38,7 @@ Browse the 11 research collections, or follow a question-led [reading path](#sta
     <td width="50%" valign="top"><a href="#foundations--general-world-models"><strong>Foundations</strong></a><br><sub>7 papers · Latent dynamics, imagination and predictive learning.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a><br><sub>16 papers · Playable environments and controllable generation.</sub></td>
+    <td width="50%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a><br><sub>17 papers · Playable environments and controllable generation.</sub></td>
     <td width="50%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a><br><sub>20 papers · Robot imagination, world-action models and policies.</sub></td>
   </tr>
   <tr>
@@ -137,10 +137,11 @@ Agent simulators and representation learning papers are not automatically consid
 
 ## Interactive Worlds & Games
 
-**16 papers** · Controllable generated interactive environments and playable simulations.
+**17 papers** · Controllable generated interactive environments and playable simulations.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **WM^MLLM** | [WM^MLLM: Turning MLLMs into World Models](https://arxiv.org/abs/2611.24193) | Checked edits update a persistent panorama | arXiv 2026 | [Code](https://github.com/ztMotaLee/WM_mllm) (partial) · [Project](https://ztmotalee.github.io/wmmllm/) |
 | **EvoWorld (Out-of-Sight)** | [EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models](https://arxiv.org/abs/2611.06748) | Explicit event reasoning drives off-screen world-state evolution | arXiv 2026 | [Data](https://huggingface.co/datasets/Tommy-Bie/EvoWorld-Data) |
 | **Fight World Model** | [Fight World Model: Customizable Combat through Visual Interaction Proxies](https://arxiv.org/abs/2610.40607) | Combat rules drive controllable visual state transitions | arXiv 2026 | [Repository](https://github.com/fight-world-model/FWM) (code pending) · [Project](https://fight-world-model.github.io/) |
 | **L3G-World** | [L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](https://arxiv.org/abs/2610.40614) | Persistent latent 3D Gaussian memory for real-time world generation | arXiv 2026 | [Repository](https://github.com/cvlab-kaist/L3G-World) (code pending) · [Project](https://cvlab-kaist.github.io/L3G-World/) |
@@ -514,11 +515,13 @@ Official project/industry releases here are not counted as scholarly publication
 | Marble | Spatial worlds | [World Labs](https://www.worldlabs.ai/blog/marble-world-model) |
 | Matrix-Game 4 | Interactive games | [Repository](https://github.com/SkyworkAI/Matrix-Game/tree/main/Matrix-Game-4) |
 | NVIDIA Cosmos | Physical AI | [Repository](https://github.com/NVIDIA/cosmos) |
+| Med-BEAM | Healthcare (company benchmark: 24-hour clinical action prediction) | [Knit Health](https://www.knit.health/newsroom/building-a-world-model-for-healthcare) · [Benchmark](https://www.knit.health/newsroom/med-beam-early-benchmark-results) |
 | GAIA-3 | Driving | [Wayve](https://wayve.ai/thinking/gaia-3/) |
 | Waymo World Model | Driving | [Waymo](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation) |
 
 ## Recent Updates
 
+- **2026-11-23:** Added WM^MLLM as a persistent interactive scene system with partial code and listed Med-BEAM with its company-reported clinical action benchmark.
 - **2026-11-19:** Retained Cell-JEPA, JEPA-DNA, AD-L-JEPA and FusDreamer as related representation or fusion references, with their roles identified in the tables. Removed Mask Forcing and VideoRAE, which focus on general video-generation infrastructure.
 - **2026-11-09:** Added eight world models spanning driving (INTERACT, CoPhy), embodied action (Gnomon4D, FloMo), interactive worlds (EvoWorld, L3G-World), multi-agent interaction (ME-World) and Earth observation (E²Forecast). Verified paper links and distinguished released code from project-only repositories.
 - **2026-11-03:** Refreshed the research guide with a vector cover, collection navigation, reading routes and a dedicated contribution guide.

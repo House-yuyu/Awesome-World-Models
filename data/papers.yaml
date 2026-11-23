@@ -1,5 +1,5 @@
 schema_version: 2
-updated_date: '2026-11-19'
+updated_date: '2026-11-23'
 papers:
 - model: World Model Interpretability
   title: 'World Model Interpretability: From Decoding Representations to Understanding Latent Worlds'
@@ -3929,3 +3929,24 @@ papers:
   - "https://rgu-repository.worktribe.com/output/2762032/fusdreamer-label-efficient-remote-sensing-world-model-for-multimodal-data-classification"
   - "https://h-chen.com/assets/paper/2025/FusDreamer_Label-Efficient_Remote_Sensing_World_Model_for_Multimodal_Data_Classification.pdf"
   - "https://github.com/Cimy-wang/FusDreamer"
+- model: WM^MLLM
+  title: 'WM^MLLM: Turning MLLMs into World Models'
+  paper_url: https://arxiv.org/abs/2611.24193
+  arxiv_id: '2611.24193'
+  year: 2026
+  venue: arXiv
+  category: interactive
+  focus: 'Checked edits update a persistent panorama'
+  code_url: https://github.com/ztMotaLee/WM_mllm
+  project_url: https://ztmotalee.github.io/wmmllm/
+  code_status: partial
+  publication_status: preprint
+  scope: BACKGROUND
+  published_date: '2026-11-18'
+  added_date: '2026-11-23'
+  verified_date: '2026-11-23'
+  summary: 'Maintains a revisioned panorama and uses multimodal models to propose and check edits before updating the state. Camera revisits reuse the stored state. Evaluation covers edit locality, persistence and camera return. The released session engine and scoring code depend on external models, and the video generator, weights and original evaluation outputs are outside the release.'
+  sources:
+  - https://arxiv.org/abs/2611.24193
+  - https://ztmotalee.github.io/wmmllm/
+  - https://github.com/ztMotaLee/WM_mllm
