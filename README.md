@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-202-blue?style=flat-square&amp;labelColor=162337&amp;color=2dd4bf" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-205-blue?style=flat-square&amp;labelColor=162337&amp;color=2dd4bf" alt="Paper count"></a>
   <a href="#explore"><img src="https://img.shields.io/badge/collections-11-teal?style=flat-square&amp;labelColor=162337&amp;color=7dd3fc" alt="Collection count"></a>
-  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--11--23-brightgreen?style=flat-square&amp;labelColor=162337&amp;color=a3c9b8" alt="Last catalog update"></a>
+  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--12--02-brightgreen?style=flat-square&amp;labelColor=162337&amp;color=a3c9b8" alt="Last catalog update"></a>
   <a href="https://github.com/House-yuyu/Awesome-World-Models/stargazers"><img src="https://img.shields.io/github/stars/House-yuyu/Awesome-World-Models?style=flat-square&amp;labelColor=162337&amp;color=e8c981" alt="GitHub stars"></a>
 </p>
 
@@ -39,19 +39,19 @@ Browse the 11 research collections, or follow a question-led [reading path](#sta
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a><br><sub>17 papers · Playable environments and controllable generation.</sub></td>
-    <td width="50%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a><br><sub>20 papers · Robot imagination, world-action models and policies.</sub></td>
+    <td width="50%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a><br><sub>21 papers · Robot imagination, world-action models and policies.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#medical--biological-world-models"><strong>Medicine &amp; Biology</strong></a><br><sub>15 papers · Clinical trajectories, cells and molecular dynamics.</sub></td>
     <td width="50%" valign="top"><a href="#social--multi-agent-world-models"><strong>Social &amp; Multi-Agent</strong></a><br><sub>6 papers · Agent interactions and social simulation.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a><br><sub>7 papers · Physical processes, weather and scientific discovery.</sub></td>
+    <td width="50%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a><br><sub>8 papers · Physical processes, weather and scientific discovery.</sub></td>
     <td width="50%" valign="top"><a href="#remote-sensing--earth-observation"><strong>Remote Sensing &amp; Earth Observation</strong></a><br><sub>8 papers · Satellite futures, vegetation and spatial extrapolation.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#video--spatial-world-models"><strong>Video &amp; Spatial Worlds</strong></a><br><sub>3 papers · Visual prediction, geometry and spatial memory.</sub></td>
-    <td width="50%" valign="top"><a href="#general-world-model-benchmarks"><strong>Benchmarks &amp; Evaluation</strong></a><br><sub>7 papers · Action fidelity, physical consistency and geometry.</sub></td>
+    <td width="50%" valign="top"><a href="#general-world-model-benchmarks"><strong>Benchmarks &amp; Evaluation</strong></a><br><sub>8 papers · Action fidelity, physical consistency and geometry.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#autonomous-driving-world-models"><strong>Autonomous Driving</strong></a><br><sub>103 papers · Generation, planning, world-action, JEPA and VLA.</sub></td>
@@ -163,10 +163,11 @@ Agent simulators and representation learning papers are not automatically consid
 
 ## Robotics & Embodied World Models
 
-**20 papers** · Robot-action-conditioned video, imagined state and model-based policies.
+**21 papers** · Robot-action-conditioned video, imagined state and model-based policies.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **Native LAM / PAWlicy** | [World Models as Native Latent Action Models](https://arxiv.org/abs/2611.30898) | Infers latent actions and predicts their visual effects | arXiv 2026 | [Repository](https://github.com/PAWTeam-EAI/native-lam) (code pending) · [Project](https://pawteam-eai.github.io/native-lam/) |
 | **FloMo** | [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://arxiv.org/abs/2611.05062) | 3D motion tokens transfer human-video priors to robot actions | arXiv 2026 | [Code](https://github.com/pairlab/flomo) · [Project](https://flomo-wam.github.io/) · [Weights](https://huggingface.co/shitijgovil/FloMo) |
 | **Gnomon4D** | [Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling](https://arxiv.org/abs/2611.02474) | 4D interaction motion guides where and when actions attend | arXiv 2026 | [Repository](https://github.com/Droliven/Gnomon4D) (code pending) · [Project](https://droliven.github.io/Gnomon4D/) |
 | **CausalWAM** | [CausalWAM: Learning the Causes of Actions in World Action Models](https://arxiv.org/abs/2610.42096) | Causal latent routing isolates action-driving factors | arXiv 2026 | — |
@@ -231,10 +232,11 @@ Agent simulators and representation learning papers are not automatically consid
 
 ## Physics, Weather & Scientific World Models
 
-**7 papers** · Physical and Earth-system dynamics, with related scientific predictive representation models.
+**8 papers** · Physical and Earth-system dynamics, with related scientific predictive representation models.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **IEWM** | [Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning](https://arxiv.org/abs/2611.33764) | Forecasts temperature and occupancy for HVAC control | arXiv 2026 | Not verified |
 | **Aurora** | [A foundation model for the Earth system](https://www.nature.com/articles/s41586-025-09005-y) | Earth-system forecasting across weather and oceans | Nature 2025 | [Code](https://github.com/microsoft/aurora) · [Project](https://microsoft.github.io/aurora/) · [Weights](https://huggingface.co/microsoft/aurora) |
 | **NeuralGCM** | [Neural general circulation models for weather and climate](https://www.nature.com/articles/s41586-024-07744-y) | Differentiable climate and atmosphere dynamic simulation | Nature 2024 | [Code](https://github.com/google-research/neuralgcm) |
 | **GenCast** | [Probabilistic weather forecasting with machine learning](https://www.nature.com/articles/s41586-024-08252-9) | Probabilistic atmospheric forecasts | Nature 2024 | — |
@@ -300,10 +302,11 @@ Forecasting, directional spatial extrapolation and related predictive representa
 
 ## General World-Model Benchmarks
 
-**7 papers** · Evaluation across action fidelity, physical consistency and geometry.
+**8 papers** · Evaluation across action fidelity, physical consistency and geometry.
 
 | Benchmark | Paper | Evaluation Focus | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **WorldPhy** | [WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics](https://arxiv.org/abs/2611.34130) | Scores contact, support and joint constraints in robot videos | arXiv 2026 | [Code](https://github.com/chuziyuan139/WorldPhy) · [Evaluator Weights](https://huggingface.co/pandabear139/WorldPhyReward) |
 | **GameVerse** | [GameVerse: A Minute-Scale Gameplay Dataset for Long-Horizon Interactive World Modeling](https://arxiv.org/abs/2610.37257) | Minute-scale gameplay data for long-horizon worlds | NeurIPS 2026 (accepted) | [Data](https://huggingface.co/datasets/Kangverse/GameVerse) · [Project](https://kangverse.github.io/GameVerse/) · [Code](https://github.com/kangverse/GameVerse/tree/main/data_tools) |
 | **WMEval** | [WMEval: Evaluating Interactive World Models Grounded on Physical Simulations](https://arxiv.org/abs/2610.33894) | Tests physical causality and action fidelity in Unity | arXiv 2026 | [Code](https://github.com/hao-ai-lab/WMEval) · [Project](https://snyhlx.github.io/wmeval-blog/) · [Data](https://huggingface.co/datasets/lmgame/WMEval-Lite) |
 | **AnyGoal** | [AnyGoal: On World Model Generalization Beyond Expert Rollouts](https://arxiv.org/abs/2610.26844) | Tests planning beyond expert-rollout distributions | arXiv 2026 | [Code](https://github.com/galilai-group/AnyGoal) · [Project](https://hazel-heejeong-nam.github.io/anygoal/) |
@@ -521,6 +524,7 @@ Official project/industry releases here are not counted as scholarly publication
 
 ## Recent Updates
 
+- **2026-12-02:** Added WorldPhy for robot video evaluation, Native LAM / PAWlicy for latent action modeling, and IEWM for indoor climate control.
 - **2026-11-23:** Added WM^MLLM as a persistent interactive scene system with partial code and listed Med-BEAM with its company-reported clinical action benchmark.
 - **2026-11-19:** Retained Cell-JEPA, JEPA-DNA, AD-L-JEPA and FusDreamer as related representation or fusion references, with their roles identified in the tables. Removed Mask Forcing and VideoRAE, which focus on general video-generation infrastructure.
 - **2026-11-09:** Added eight world models spanning driving (INTERACT, CoPhy), embodied action (Gnomon4D, FloMo), interactive worlds (EvoWorld, L3G-World), multi-agent interaction (ME-World) and Earth observation (E²Forecast). Verified paper links and distinguished released code from project-only repositories.

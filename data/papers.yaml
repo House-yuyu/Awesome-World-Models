@@ -1,5 +1,5 @@
 schema_version: 2
-updated_date: '2026-11-23'
+updated_date: '2026-12-02'
 papers:
 - model: World Model Interpretability
   title: 'World Model Interpretability: From Decoding Representations to Understanding Latent Worlds'
@@ -3950,3 +3950,70 @@ papers:
   - https://arxiv.org/abs/2611.24193
   - https://ztmotalee.github.io/wmmllm/
   - https://github.com/ztMotaLee/WM_mllm
+- model: 'Native LAM / PAWlicy'
+  title: 'World Models as Native Latent Action Models'
+  paper_url: https://arxiv.org/abs/2611.30898
+  arxiv_id: '2611.30898'
+  year: 2026
+  venue: arXiv
+  category: robotics
+  focus: 'Infers latent actions and predicts their visual effects'
+  code_url: https://github.com/PAWTeam-EAI/native-lam
+  project_url: https://pawteam-eai.github.io/native-lam/
+  code_status: unreleased
+  publication_status: preprint
+  scope: CORE
+  published_date: '2026-11-23'
+  added_date: '2026-12-02'
+  verified_date: '2026-12-02'
+  summary: 'Uses one pretrained video diffusion model for inverse and forward dynamics. Motion counterfactual pairs train the model to encode compact latent actions, which supervise the PAWlicy robot policy. With clean demonstrations only, the average RoboTwin 2.0 success rate is 74.02% versus 68.54% for an augmented pi0.5 baseline. The public repository contains the paper and assets while the implementation and model weights are pending.'
+  sources:
+  - https://arxiv.org/abs/2611.30898
+  - https://arxiv.org/html/2611.30898v1
+  - https://pawteam-eai.github.io/native-lam/
+  - https://github.com/PAWTeam-EAI/native-lam
+- model: 'WorldPhy'
+  title: 'WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics'
+  paper_url: https://arxiv.org/abs/2611.34130
+  arxiv_id: '2611.34130'
+  year: 2026
+  venue: arXiv
+  category: bench-general
+  focus: 'Scores contact, support and joint constraints in robot videos'
+  code_url: https://github.com/chuziyuan139/WorldPhy
+  project_url: ''
+  code_status: released
+  publication_status: preprint
+  scope: CORE
+  published_date: '2026-11-25'
+  added_date: '2026-12-02'
+  verified_date: '2026-12-02'
+  resources:
+  - label: Evaluator Weights
+    url: https://huggingface.co/pandabear139/WorldPhyReward
+  summary: 'Evaluates generated robot manipulation videos using 300 initial-image and instruction pairs. The released evaluator scores six physical dimensions plus instruction following and is compared with human ratings. Results characterize video plausibility and do not measure closed-loop robot control.'
+  sources:
+  - https://arxiv.org/abs/2611.34130
+  - https://arxiv.org/html/2611.34130v1
+  - https://github.com/chuziyuan139/WorldPhy
+  - https://huggingface.co/pandabear139/WorldPhyReward
+- model: 'IEWM'
+  title: 'Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning'
+  paper_url: https://arxiv.org/abs/2611.33764
+  arxiv_id: '2611.33764'
+  year: 2026
+  venue: arXiv
+  category: physics
+  focus: 'Forecasts temperature and occupancy for HVAC control'
+  code_url: ''
+  project_url: ''
+  code_status: unverified
+  publication_status: preprint
+  scope: CORE
+  published_date: '2026-11-25'
+  added_date: '2026-12-02'
+  verified_date: '2026-12-02'
+  summary: 'Predicts indoor temperature and occupancy trajectories under a held control action to estimate a baseline for HVAC decisions. The paper evaluates energy use, thermal discomfort and control smoothness in calibrated building simulation and Sinergym. Field validation and an official implementation have not been verified.'
+  sources:
+  - https://arxiv.org/abs/2611.33764
+  - https://arxiv.org/html/2611.33764v1
