@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Model Atlas · Awesome World Models</title>
+  <meta name="description" content="Explore world models for robotics, interactive worlds, driving, science, and more. Find papers, browse code and build a reading list.">
+  <meta name="theme-color" content="#031724">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="terrain.webp" as="image">
+  <link rel="preload" href="catalog.json" as="fetch" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="atlas.js" defer></script>
+</head>
+<body>
+  <a href="#library" class="skip">Skip to papers</a>
+  <header>
+    <div class="wrap topbar">
+      <a href="./" class="brand"><img src="mark.svg" width="34" height="34" alt="">Awesome World Models</a>
+      <nav aria-label="Main">
+        <a href="#explore" data-page="explore">Explore</a>
+        <a href="#paths" data-page="paths">Reading paths</a>
+        <a href="#saved" data-page="saved"><span data-icon="bookmark"></span>Saved <small id="savedCount" hidden></small></a>
+      </nav>
+      <a class="github" href="https://github.com/House-yuyu/Awesome-World-Models" target="_blank" rel="noopener" aria-label="GitHub repository"><span data-icon="github"></span><span>GitHub</span></a>
+    </div>
+    <div class="wrap intro">
+      <h1>World Model <em>Atlas</em></h1>
+      <p id="introText">A curated library of world model research, code and benchmarks.</p>
+      <form role="search" id="search">
+        <span data-icon="search"></span>
+        <input id="query" type="search" autocomplete="off" placeholder="Search papers, models, or topics…" aria-label="Search papers, models, or topics">
+        <kbd>/</kbd>
+        <button type="button" title="Clear search" id="clearSearch" hidden data-icon="close"></button>
+      </form>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="loading" role="status">Loading the collection…</p>
+    <noscript>JavaScript is required for filtering. <a href="https://github.com/House-yuyu/Awesome-World-Models#explore">Browse the complete list on GitHub</a>.</noscript>
+    <section id="browse" hidden aria-labelledby="collectionTitle">
+      <div class="toolbar">
+        <h2 id="collectionTitle">Collections</h2>
+        <div class="slideControls">
+          <button id="showAll" aria-expanded="false" aria-controls="collections">View all</button>
+          <button class="round" id="prev" aria-label="Previous collections" data-icon="left"></button>
+          <button class="round" id="next" aria-label="Next collections" data-icon="right"></button>
+        </div>
+      </div>
+      <div id="collections"></div>
+    </section>
+    <section id="paths" hidden aria-labelledby="pathsTitle">
+      <h2 id="pathsTitle">Reading paths</h2>
+      <div id="routes"></div>
+    </section>
+    <section id="library" hidden aria-labelledby="paperHeading">
+      <div class="toolbar libraryBar">
+        <h2 id="paperHeading"><span id="paperTitle">Papers</span> <span class="count" id="count" aria-live="polite"></span></h2>
+        <div id="tools">
+          <label class="switch"><input type="checkbox" id="code"><span></span>With code</label>
+          <label class="control"><select id="year" aria-label="Publication year"><option value="">All years</option></select><span data-icon="down"></span></label>
+          <button class="control" id="filter" aria-haspopup="dialog"><span data-icon="sliders"></span>Filters<small id="filterCount" hidden></small></button>
+          <label class="control sort"><span data-icon="sort"></span><select id="sort" aria-label="Sort papers">
+            <option value="recent">Recently added</option>
+            <option value="new">Newest first</option>
+            <option value="old">Oldest first</option>
+            <option value="name">Model A–Z</option>
+          </select><span data-icon="down"></span></label>
+        </div>
+      </div>
+      <div id="active"></div>
+      <div id="papers"></div>
+      <button class="control more" id="loadMore" hidden>Show more papers</button>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span id="updated"></span>
+    <a href="https://github.com/House-yuyu/Awesome-World-Models#datasets--toolkits">Datasets &amp; toolkits</a>
+    <a href="https://github.com/House-yuyu/Awesome-World-Models/blob/main/CONTRIBUTING.md">Contribute</a>
+    <a href="https://github.com/House-yuyu/Awesome-World-Models/issues/new">Suggest a paper</a>
+  </footer>
+  <dialog id="filters" aria-labelledby="filterTitle">
+    <div class="toolbar"><h2 id="filterTitle">Filter papers</h2><button class="round" data-close aria-label="Close filters" data-icon="close"></button></div>
+    <form id="filterForm">
+      <label>Collection<select name="group"></select></label>
+      <label id="subgroup" hidden>Topic<select name="category"></select></label>
+      <label>Publication status<select name="status">
+        <option value="">Any status</option><option value="published">Published</option>
+        <option value="accepted">Accepted</option><option value="preprint">Preprint</option>
+      </select></label>
+      <label>Venue<select name="venue"><option value="">All venues</option></select></label>
+      <label>Scope<select name="scope">
+        <option value="">All scopes</option><option value="CORE">Core</option>
+        <option value="RELATED">Related</option><option value="BACKGROUND">Background</option>
+      </select></label>
+      <div class="toolbar"><button type="button" id="reset">Clear all</button><button type="submit" class="primary">Apply filters</button></div>
+    </form>
+  </dialog>
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <div class="toolbar"><strong id="model"></strong><button data-close class="round" aria-label="Close paper" data-icon="close"></button></div>
+    <article id="info"></article>
+  </dialog>
+  <div role="status" class="notice" id="notice" hidden></div>
+</body>
+</html>

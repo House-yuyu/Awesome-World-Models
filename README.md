@@ -1,61 +1,57 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="assets/world-models-banner.svg" width="100%" alt="Awesome World Models — a cross-domain research atlas. Learn dynamics. Imagine what comes next.">
+  <a href="https://world-model-atlas.slimcloth32.chatgpt.site"><img src="assets/world-models-banner.svg" width="100%" alt="Awesome World Models — a cross-domain atlas of papers, code and benchmarks"></a>
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-205-blue?style=flat-square&amp;labelColor=162337&amp;color=2dd4bf" alt="Paper count"></a>
-  <a href="#explore"><img src="https://img.shields.io/badge/collections-11-teal?style=flat-square&amp;labelColor=162337&amp;color=7dd3fc" alt="Collection count"></a>
-  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--12--02-brightgreen?style=flat-square&amp;labelColor=162337&amp;color=a3c9b8" alt="Last catalog update"></a>
-  <a href="https://github.com/House-yuyu/Awesome-World-Models/stargazers"><img src="https://img.shields.io/github/stars/House-yuyu/Awesome-World-Models?style=flat-square&amp;labelColor=162337&amp;color=e8c981" alt="GitHub stars"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-205-blue?style=flat-square&amp;labelColor=092334&amp;color=64dfc8" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/collections-11-teal?style=flat-square&amp;labelColor=092334&amp;color=9fdaf3" alt="Collection count"></a>
+  <a href="#how-to-read-this-list"><img src="https://img.shields.io/badge/with%20code-97-blue?style=flat-square&amp;labelColor=092334&amp;color=99e2ba" alt="Papers with released code"></a>
+  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--12--02-brightgreen?style=flat-square&amp;labelColor=092334&amp;color=bad4e2" alt="Last catalog update"></a>
+  <a href="https://github.com/House-yuyu/Awesome-World-Models/stargazers"><img src="https://img.shields.io/github/stars/House-yuyu/Awesome-World-Models?style=flat-square&amp;labelColor=092334&amp;color=ffda8c" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
-  <strong>World models across domains.</strong><br>
-  A curated research atlas spanning interactive games, robotics, medicine, Earth systems and driving, with papers, resources and benchmarks.
+  <strong>How do models predict what happens next, and how do actions change that future?</strong><br>
+  Compare papers, implementations and benchmarks across games, robotics, medicine, driving and the sciences.
 </p>
 
 <p align="center">
-  <a href="#explore"><strong>Explore domains</strong></a> &nbsp; · &nbsp;
-  <a href="#start-here">Guided reading</a> &nbsp; · &nbsp;
-  <a href="#how-to-read-this-list">Scope &amp; labels</a> &nbsp; · &nbsp;
-  <a href="#recent-updates">Latest updates</a> &nbsp; · &nbsp;
+  <a href="https://world-model-atlas.slimcloth32.chatgpt.site"><strong>Project Page · World Model Atlas</strong></a> &nbsp; · &nbsp;
+  <a href="#start-here">Reading paths</a> &nbsp; · &nbsp;
+  <a href="#datasets--toolkits">Datasets</a> &nbsp; · &nbsp;
+  <a href="#industrial--research-systems">Systems</a> &nbsp; · &nbsp;
+  <a href="#recent-updates">Updates</a> &nbsp; · &nbsp;
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
-Use each entry to compare its **main idea**, **publication status** and **available resources**. Every paper has one primary category, while related predictive representations and simulators are clearly identified.
-
 ## Explore
 
-Browse the 11 research collections, or follow a question-led [reading path](#start-here). Driving is one application alongside interactive, embodied, medical and scientific world models.
+[Search the atlas](https://world-model-atlas.slimcloth32.chatgpt.site) by topic, year or venue, filter for released code, or save papers in your browser. Start with the [interactive reading paths](https://world-model-atlas.slimcloth32.chatgpt.site/#paths) for a guided introduction.
 
 <!-- NAVIGATION_START -->
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><a href="#surveys--perspectives"><strong>Surveys &amp; Perspectives</strong></a><br><sub>9 papers · Find a starting point and the bigger picture.</sub></td>
-    <td width="50%" valign="top"><a href="#foundations--general-world-models"><strong>Foundations</strong></a><br><sub>7 papers · Latent dynamics, imagination and predictive learning.</sub></td>
+    <td width="33%" valign="top"><a href="#surveys--perspectives"><strong>Surveys &amp; Perspectives</strong></a> · 9<br><sub>Surveys, taxonomies and open questions.</sub></td>
+    <td width="33%" valign="top"><a href="#foundations--general-world-models"><strong>Foundations</strong></a> · 7<br><sub>Latent dynamics, imagination and predictive learning.</sub></td>
+    <td width="33%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a> · 17<br><sub>Playable environments and controllable generation.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a><br><sub>17 papers · Playable environments and controllable generation.</sub></td>
-    <td width="50%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a><br><sub>21 papers · Robot imagination, world-action models and policies.</sub></td>
+    <td width="33%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a> · 21<br><sub>Robot rollouts and action policies.</sub></td>
+    <td width="33%" valign="top"><a href="#medical--biological-world-models"><strong>Medicine &amp; Biology</strong></a> · 15<br><sub>Patients, cells and molecules.</sub></td>
+    <td width="33%" valign="top"><a href="#social--multi-agent-world-models"><strong>Social &amp; Multi-Agent</strong></a> · 6<br><sub>Agent interactions and social simulation.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#medical--biological-world-models"><strong>Medicine &amp; Biology</strong></a><br><sub>15 papers · Clinical trajectories, cells and molecular dynamics.</sub></td>
-    <td width="50%" valign="top"><a href="#social--multi-agent-world-models"><strong>Social &amp; Multi-Agent</strong></a><br><sub>6 papers · Agent interactions and social simulation.</sub></td>
+    <td width="33%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a> · 8<br><sub>Physical processes, weather and scientific discovery.</sub></td>
+    <td width="33%" valign="top"><a href="#remote-sensing--earth-observation"><strong>Earth Observation</strong></a> · 8<br><sub>Satellite forecasts and spatial prediction.</sub></td>
+    <td width="33%" valign="top"><a href="#video--spatial-world-models"><strong>Video &amp; Spatial Worlds</strong></a> · 3<br><sub>Visual prediction, geometry and spatial memory.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a><br><sub>8 papers · Physical processes, weather and scientific discovery.</sub></td>
-    <td width="50%" valign="top"><a href="#remote-sensing--earth-observation"><strong>Remote Sensing &amp; Earth Observation</strong></a><br><sub>8 papers · Satellite futures, vegetation and spatial extrapolation.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="#video--spatial-world-models"><strong>Video &amp; Spatial Worlds</strong></a><br><sub>3 papers · Visual prediction, geometry and spatial memory.</sub></td>
-    <td width="50%" valign="top"><a href="#general-world-model-benchmarks"><strong>Benchmarks &amp; Evaluation</strong></a><br><sub>8 papers · Action fidelity, physical consistency and geometry.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="#autonomous-driving-world-models"><strong>Autonomous Driving</strong></a><br><sub>103 papers · Generation, planning, world-action, JEPA and VLA.</sub></td>
-    <td width="50%" valign="top"><a href="#datasets--toolkits"><strong>Datasets &amp; Toolkits</strong></a><br><sub>Training data, evaluation suites and research systems.</sub></td>
+    <td width="33%" valign="top"><a href="#general-world-model-benchmarks"><strong>Benchmarks &amp; Evaluation</strong></a> · 8<br><sub>Action fidelity, physical consistency and geometry.</sub></td>
+    <td width="33%" valign="top"><a href="#autonomous-driving-world-models"><strong>Autonomous Driving</strong></a> · 103<br><sub>Generation, planning, JEPA and VLA.</sub></td>
+    <td width="33%" valign="top"><a href="#datasets--toolkits"><strong>Datasets &amp; Toolkits</strong></a><br><sub>Training sets and evaluation suites.</sub></td>
   </tr>
 </table>
 
@@ -63,7 +59,7 @@ Browse the 11 research collections, or follow a question-led [reading path](#sta
 
 ## Start here
 
-A short route into each research question. Follow the representative papers, then explore the full collection.
+Choose a question and read from left to right. Each path ends with a link to the full collection.
 
 | Research question | Start with | Explore more |
 | --- | --- | --- |
@@ -76,26 +72,15 @@ A short route into each research question. Follow the representative papers, the
 | **How should world models be evaluated?** | [WorldSimBench](https://proceedings.mlr.press/v267/qin25f.html) → [WMEval](https://arxiv.org/abs/2610.33894) → [Orbia](https://arxiv.org/abs/2610.20693) | [General benchmarks](#general-world-model-benchmarks) |
 | **How do world models support driving?** | [DrivingWorld](https://arxiv.org/abs/2412.19505) → [WorldLens](https://arxiv.org/abs/2512.10958) → [NAVSIM v2](https://arxiv.org/abs/2506.04218) | [Autonomous driving](#autonomous-driving-world-models) |
 
-For the bigger picture, start with [surveys](#surveys--perspectives). For reusable data and research systems, see [Datasets & Toolkits](#datasets--toolkits) and [Industrial & Research Systems](#industrial--research-systems).
-
 ## How to read this list
 
-**Scope.** Core world models predict evolving states or the consequences of actions. Selected predictive representation models, simulators and related VLA methods appear as identified context; masked-feature prediction alone does not establish temporal dynamics or intervention modeling.
+Each paper has one primary collection. We select work that introduces a predictive mechanism, demonstrates an application or tests how well a model anticipates change. The [evaluation guide](#definitions--evaluation) explains how the tasks differ.
 
-**Resources.** **Code** means implementation; **Repository** means a repository without confirmed implementation availability; **Project** and **Data** are other resource types. Partial or pending releases are marked. **Not verified** means an accessible official implementation was not confirmed. Preprints appear as **arXiv**; verified acceptances are labeled separately.
-
-<details>
-<summary><strong>Scope: what counts as a world model here?</strong></summary>
-
-| Model type | Included role |
+| Label | Meaning |
 | --- | --- |
-| **Predictive / actionable world models** | Predict future dynamics or the consequences of actions, decisions and interventions |
-| **World foundation / predictive representation models** | Learn predictive latent representations for perception, planning or scientific analysis |
-| **Related simulators / evaluation tools** | Simulated interactions and benchmarks; not necessarily learned causal world models |
-
-Agent simulators and representation learning papers are not automatically considered validated causal world models. See [Definitions & Evaluation](#definitions--evaluation) for interpretation and evaluation considerations.
-
-</details>
+| **Code** | An implementation is available. The code count excludes partial, pending and unverified releases. |
+| **Repository** · **Project** · **Data** | A repository, project page or dataset. Availability notes flag pending or unverified implementations. |
+| **arXiv** · **accepted** | A preprint or a verified acceptance. Published work lists the venue and year. |
 
 ---
 
@@ -556,7 +541,7 @@ Evaluate temporal consistency, physical and action fidelity, long-horizon reliab
 
 Found a useful paper, a released implementation or a broken link? [Suggest a paper or correction](https://github.com/House-yuyu/Awesome-World-Models/issues/new), or follow the [contribution guide](CONTRIBUTING.md) to submit a pull request.
 
-The catalog lives in [`data/papers.yaml`](data/papers.yaml). Paper tables, collection navigation and metadata badges are generated together, keeping the guide consistent as it grows.
+The catalog lives in [`data/papers.yaml`](data/papers.yaml). The [generator](scripts/generate_readme.py) builds the tables, badges and [interactive atlas index](docs/catalog.json) together and validates the reading paths.
 
 ## Acknowledgements
 
@@ -565,7 +550,5 @@ Built on the original autonomous-driving bibliography and expanded across dynami
 ---
 
 <p align="center">
-  <strong>Keep a map of the field close at hand.</strong><br>
-  If this collection helps your research, a star makes it easier to find again.<br><br>
-  <a href="#top">Back to top</a> · <a href="CONTRIBUTING.md">Help improve the collection</a>
+  <a href="#top">Back to top</a> · <a href="#explore">All collections</a> · <a href="CONTRIBUTING.md">Contribute</a>
 </p>

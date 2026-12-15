@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Generate the README catalog, navigation and badges; use --check to verify.
+"""Build the README and the searchable atlas from one catalog.
 
 Only the marked paper/navigation blocks and metadata badges are generated.
 Unknown categories and duplicate papers fail validation instead of being omitted.
 """
 import argparse
+import json
 import re
 import sys
 from datetime import date
@@ -197,6 +198,10 @@ def paper_count(count):
     return f"{count} {'paper' if count == 1 else 'papers'}"
 
 
+def has_code(paper):
+    return bool(paper.get("code_url")) and paper.get("code_status", "released") == "released"
+
+
 def child_sections(parent_category):
     children, active = [], False
     for section in SECTIONS:
@@ -213,47 +218,50 @@ def child_sections(parent_category):
 def collections(papers):
     """Derive top-level collections from the same hierarchy as the paper tables."""
     groups = []
-    for category, heading, level, description, _ in SECTIONS:
+    for category, heading, level, _, _ in SECTIONS:
         members = [paper for paper in papers if paper["category"] == category]
         if category in PARENTS:
-            parent, intro = PARENTS[category]
-            groups.append({"heading": parent, "description": intro, "count": 0})
+            parent, _ = PARENTS[category]
+            groups.append({"heading": parent, "categories": {}, "count": 0})
         elif level == 1:
-            groups.append({"heading": heading, "description": description, "count": 0})
+            groups.append({"heading": heading, "categories": {}, "count": 0})
+        groups[-1]["categories"][category] = heading.split(": ", 1)[-1]
         groups[-1]["count"] += len(members)
     return [group for group in groups if group["count"]]
 
 
+NAVIGATION = {
+    "Surveys & Perspectives": ("Surveys & Perspectives", "Surveys, taxonomies and open questions."),
+    "Foundations & General World Models": ("Foundations", "Latent dynamics, imagination and predictive learning."),
+    "Interactive Worlds & Games": ("Interactive Worlds & Games", "Playable environments and controllable generation."),
+    "Robotics & Embodied World Models": ("Robotics & Embodied AI", "Robot rollouts and action policies."),
+    "Medical & Biological World Models": ("Medicine & Biology", "Patients, cells and molecules."),
+    "Social & Multi-Agent World Models": ("Social & Multi-Agent", "Agent interactions and social simulation."),
+    "Physics, Weather & Scientific World Models": ("Physics & Weather", "Physical processes, weather and scientific discovery."),
+    "Remote Sensing & Earth Observation": ("Earth Observation", "Satellite forecasts and spatial prediction."),
+    "Video & Spatial World Models": ("Video & Spatial Worlds", "Visual prediction, geometry and spatial memory."),
+    "General World-Model Benchmarks": ("Benchmarks & Evaluation", "Action fidelity, physical consistency and geometry."),
+    "Autonomous Driving World Models": ("Autonomous Driving", "Generation, planning, JEPA and VLA."),
+}
+
+
 def generate_navigation(catalog):
-    navigation = {
-        "Surveys & Perspectives": ("Surveys & Perspectives", "Find a starting point and the bigger picture."),
-        "Foundations & General World Models": ("Foundations", "Latent dynamics, imagination and predictive learning."),
-        "Interactive Worlds & Games": ("Interactive Worlds & Games", "Playable environments and controllable generation."),
-        "Robotics & Embodied World Models": ("Robotics & Embodied AI", "Robot imagination, world-action models and policies."),
-        "Medical & Biological World Models": ("Medicine & Biology", "Clinical trajectories, cells and molecular dynamics."),
-        "Social & Multi-Agent World Models": ("Social & Multi-Agent", "Agent interactions and social simulation."),
-        "Physics, Weather & Scientific World Models": ("Physics & Weather", "Physical processes, weather and scientific discovery."),
-        "Remote Sensing & Earth Observation": ("Remote Sensing & Earth Observation", "Satellite futures, vegetation and spatial extrapolation."),
-        "Video & Spatial World Models": ("Video & Spatial Worlds", "Visual prediction, geometry and spatial memory."),
-        "General World-Model Benchmarks": ("Benchmarks & Evaluation", "Action fidelity, physical consistency and geometry."),
-        "Autonomous Driving World Models": ("Autonomous Driving", "Generation, planning, world-action, JEPA and VLA."),
-    }
     groups = collections(catalog["papers"])
     cards = []
     for group in groups:
         heading = group["heading"]
-        label, description = navigation[heading]
+        label, description = NAVIGATION[heading]
         cards.append(
-            f'<a href="#{heading_anchor(heading)}"><strong>{escape(label)}</strong></a>'
-            f'<br><sub>{paper_count(group["count"])} · {escape(description)}</sub>'
+            f'<a href="#{heading_anchor(heading)}"><strong>{escape(label)}</strong></a> · {group["count"]}'
+            f'<br><sub>{escape(description)}</sub>'
         )
     cards.append('<a href="#datasets--toolkits"><strong>Datasets &amp; Toolkits</strong></a>'
-                 '<br><sub>Training data, evaluation suites and research systems.</sub>')
+                 '<br><sub>Training sets and evaluation suites.</sub>')
     lines = [NAV_START_MARKER, "", '<table width="100%">']
-    for i in range(0, len(cards), 2):
+    for i in range(0, len(cards), 3):
         lines.append("  <tr>")
-        for card in cards[i:i + 2]:
-            lines.append(f'    <td width="50%" valign="top">{card}</td>')
+        for card in cards[i:i + 3]:
+            lines.append(f'    <td width="33%" valign="top">{card}</td>')
         lines.append("  </tr>")
     lines.extend(["</table>", "", NAV_END_MARKER])
     return "\n".join(lines)
@@ -302,6 +310,11 @@ def render_readme(content, catalog):
                            generate_papers_section(catalog["papers"]))
     result = replace_block(result, NAV_START_MARKER, NAV_END_MARKER,
                            generate_navigation(catalog))
+    releases = sum(has_code(p) for p in catalog["papers"])
+    result, count = re.subn(r"https://img\.shields\.io/badge/with%20code-\d+-blue",
+                            f"https://img.shields.io/badge/with%20code-{releases}-blue", result)
+    if count != 1:
+        raise ValueError("README must contain exactly one code badge")
     result, count = re.subn(r"https://img\.shields\.io/badge/papers-\d+-blue",
                            f"https://img.shields.io/badge/papers-{len(catalog['papers'])}-blue", result)
     if count != 1:
@@ -318,22 +331,59 @@ def render_readme(content, catalog):
     return result
 
 
+def build_atlas(catalog, readme):
+    """Export public metadata and check that every reading path resolves."""
+    papers = catalog["papers"]
+    urls = {paper["paper_url"] for paper in papers}
+    groups = collections(papers)
+    for group in groups:
+        group["label"] = NAVIGATION[group["heading"]][0]
+        group["anchor"] = heading_anchor(group["heading"])
+
+    routes = []
+    guide = readme.partition("## Start here\n")[2].partition("\n## ")[0]
+    for row in guide.splitlines():
+        if not row.startswith("| **"):
+            continue
+        question, reading, destination = row.strip("| ").split(" | ")
+        links = re.findall(r"\]\((https?://[^)]+)\)", reading)
+        anchor = re.search(r"\]\(#([\w-]+)\)", destination)
+        if not links or not set(links) <= urls:
+            raise ValueError(f"Check reading path links for {question}")
+        if not anchor or not any(group["anchor"] == anchor[1] for group in groups):
+            raise ValueError(f"Unknown reading path destination for {question}")
+        routes.append({"question": question.strip("*"), "papers": links, "anchor": anchor[1]})
+    if not routes:
+        raise ValueError("Missing reading paths in the README")
+
+    fields = ("title", "model", "paper_url", "category", "focus", "year", "venue", "scope",
+              "publication_status", "publication_url", "added_date", "published_date", "arxiv_id",
+              "code_url", "code_status", "project_url", "resources", "summary", "tags")
+    records = [{key: paper[key] for key in fields if paper.get(key)} for paper in papers]
+    metadata = {"updated": catalog["updated_date"], "collections": groups, "paths": routes}
+    # Keep one paper per line so individual changes are easy to review.
+    header = json.dumps(metadata, ensure_ascii=False, indent=2, default=str)
+    rows = [json.dumps(paper, ensure_ascii=False, default=str) for paper in records]
+    return header[:-2] + ',\n  "papers": [\n    ' + ',\n    '.join(rows) + '\n  ]\n}\n'
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Validate metadata and fail if README needs regeneration")
+    parser.add_argument("--check", action="store_true", help="Check catalog, README and atlas without writing")
     args = parser.parse_args(argv)
     try:
         catalog = load_catalog(ROOT / "data/papers.yaml")
         path = ROOT / "README.md"
         current = path.read_text(encoding="utf-8")
         expected = render_readme(current, catalog)
-        if args.check:
-            if current != expected:
-                sys.exit("README.md is out of date. Run python scripts/generate_readme.py")
-            print(f"Validated {len(catalog['papers'])} unique papers; README.md is up to date.")
-        else:
-            path.write_text(expected, encoding="utf-8")
-            print(f"Generated {len(catalog['papers'])} papers across {len(CATEGORIES)} categories.")
+        outputs = {path: expected, ROOT / "docs/catalog.json": build_atlas(catalog, expected)}
+        for target, content in outputs.items():
+            if target.exists() and target.read_text(encoding="utf-8") == content:
+                continue
+            if args.check:
+                sys.exit(f"{target.name} is out of date. Run python scripts/generate_readme.py")
+            target.write_text(content, encoding="utf-8")
+        print(f"Validated {len(catalog['papers'])} unique papers. README and atlas are in sync.")
     except (KeyError, TypeError, ValueError, OSError, yaml.YAMLError) as error:
         sys.exit(f"Error: {error}")
 
