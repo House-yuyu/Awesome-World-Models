@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-205-blue?style=flat-square&amp;labelColor=092334&amp;color=64dfc8" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-220-blue?style=flat-square&amp;labelColor=092334&amp;color=64dfc8" alt="Paper count"></a>
   <a href="#explore"><img src="https://img.shields.io/badge/collections-11-teal?style=flat-square&amp;labelColor=092334&amp;color=9fdaf3" alt="Collection count"></a>
-  <a href="#how-to-read-this-list"><img src="https://img.shields.io/badge/with%20code-97-blue?style=flat-square&amp;labelColor=092334&amp;color=99e2ba" alt="Papers with released code"></a>
-  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--12--02-brightgreen?style=flat-square&amp;labelColor=092334&amp;color=bad4e2" alt="Last catalog update"></a>
+  <a href="#how-to-read-this-list"><img src="https://img.shields.io/badge/with%20code-106-blue?style=flat-square&amp;labelColor=092334&amp;color=99e2ba" alt="Papers with released code"></a>
+  <a href="#recent-updates"><img src="https://img.shields.io/badge/last%20updated-2026--12--29-brightgreen?style=flat-square&amp;labelColor=092334&amp;color=bad4e2" alt="Last catalog update"></a>
   <a href="https://github.com/House-yuyu/Awesome-World-Models/stargazers"><img src="https://img.shields.io/github/stars/House-yuyu/Awesome-World-Models?style=flat-square&amp;labelColor=092334&amp;color=ffda8c" alt="GitHub stars"></a>
 </p>
 
@@ -35,22 +35,22 @@
 <table width="100%">
   <tr>
     <td width="33%" valign="top"><a href="#surveys--perspectives"><strong>Surveys &amp; Perspectives</strong></a> · 9<br><sub>Surveys, taxonomies and open questions.</sub></td>
-    <td width="33%" valign="top"><a href="#foundations--general-world-models"><strong>Foundations</strong></a> · 7<br><sub>Latent dynamics, imagination and predictive learning.</sub></td>
-    <td width="33%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a> · 17<br><sub>Playable environments and controllable generation.</sub></td>
+    <td width="33%" valign="top"><a href="#foundations--general-world-models"><strong>Foundations</strong></a> · 8<br><sub>Latent dynamics, imagination and predictive learning.</sub></td>
+    <td width="33%" valign="top"><a href="#interactive-worlds--games"><strong>Interactive Worlds &amp; Games</strong></a> · 23<br><sub>Playable environments and controllable generation.</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a> · 21<br><sub>Robot rollouts and action policies.</sub></td>
-    <td width="33%" valign="top"><a href="#medical--biological-world-models"><strong>Medicine &amp; Biology</strong></a> · 15<br><sub>Patients, cells and molecules.</sub></td>
-    <td width="33%" valign="top"><a href="#social--multi-agent-world-models"><strong>Social &amp; Multi-Agent</strong></a> · 6<br><sub>Agent interactions and social simulation.</sub></td>
+    <td width="33%" valign="top"><a href="#robotics--embodied-world-models"><strong>Robotics &amp; Embodied AI</strong></a> · 22<br><sub>Robot rollouts and action policies.</sub></td>
+    <td width="33%" valign="top"><a href="#medical--biological-world-models"><strong>Medicine &amp; Biology</strong></a> · 18<br><sub>Patients, cells and molecules.</sub></td>
+    <td width="33%" valign="top"><a href="#social--multi-agent-world-models"><strong>Social &amp; Multi-Agent</strong></a> · 7<br><sub>Agent interactions and social simulation.</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a> · 8<br><sub>Physical processes, weather and scientific discovery.</sub></td>
+    <td width="33%" valign="top"><a href="#physics-weather--scientific-world-models"><strong>Physics &amp; Weather</strong></a> · 9<br><sub>Physical processes, weather and scientific discovery.</sub></td>
     <td width="33%" valign="top"><a href="#remote-sensing--earth-observation"><strong>Earth Observation</strong></a> · 8<br><sub>Satellite forecasts and spatial prediction.</sub></td>
     <td width="33%" valign="top"><a href="#video--spatial-world-models"><strong>Video &amp; Spatial Worlds</strong></a> · 3<br><sub>Visual prediction, geometry and spatial memory.</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="#general-world-model-benchmarks"><strong>Benchmarks &amp; Evaluation</strong></a> · 8<br><sub>Action fidelity, physical consistency and geometry.</sub></td>
-    <td width="33%" valign="top"><a href="#autonomous-driving-world-models"><strong>Autonomous Driving</strong></a> · 103<br><sub>Generation, planning, JEPA and VLA.</sub></td>
+    <td width="33%" valign="top"><a href="#autonomous-driving-world-models"><strong>Autonomous Driving</strong></a> · 105<br><sub>Generation, planning, JEPA and VLA.</sub></td>
     <td width="33%" valign="top"><a href="#datasets--toolkits"><strong>Datasets &amp; Toolkits</strong></a><br><sub>Training sets and evaluation suites.</sub></td>
   </tr>
 </table>
@@ -106,10 +106,11 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Foundations & General World Models
 
-**7 papers** · Latent dynamics and general predictive world representation learning.
+**8 papers** · Latent dynamics and general predictive world representation learning.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **ZWM** | [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) | Probes motion, depth and boundaries by perturbing visible patches | arXiv 2026 | [Code](https://github.com/awwkl/ZWM) · [BabyView 170M](https://huggingface.co/awwkl/zwm-babyview-170m) · [Kinetics 170M](https://huggingface.co/awwkl/zwm-kinetics-170m) |
 | **DreamerV3** | [Mastering Diverse Control Tasks Through World Models](https://www.nature.com/articles/s41586-025-08744-2) | General-purpose imagination-based reinforcement learning | Nature 2025 | [Code](https://github.com/danijar/dreamerv3) |
 | **V-JEPA 2** | [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985) | Predictive video features for robot planning | arXiv 2025 | [Code](https://github.com/facebookresearch/vjepa2) |
 | **TD-MPC2** | [TD-MPC2: Scalable, Robust World Models for Continuous Control](https://arxiv.org/abs/2310.16828) | Latent dynamics and trajectory optimization | ICLR 2024 | [Code](https://github.com/nicklashansen/tdmpc2) |
@@ -122,10 +123,16 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Interactive Worlds & Games
 
-**17 papers** · Controllable generated interactive environments and playable simulations.
+**23 papers** · Controllable generated interactive environments and playable simulations.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **SolarWM-Lite** | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | Transfers event and memory adapters without redistillation | arXiv 2026 | [Code](https://github.com/Junchao-cs/SolarWM) · [Project](https://junchao-cs.github.io/SolarWM-Web/) · [Weights](https://huggingface.co/junchaoh-cs/SolarWM-Lite-H3-33B) · [Data splits](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Lite-Data) |
+| **StreamRender-H3** | [StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render](https://arxiv.org/abs/2612.39090) | Streams diffusion video from a game engine’s semantic maps | arXiv 2026 | [Code](https://github.com/NVlabs/Sana/tree/sol-engine/models/streamrender_h3) · [Project](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) · [Weights](https://huggingface.co/Efficient-Large-Model/StreamRender-H3) |
+| **JiT-World** | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | Builds new regions and character behavior as players explore | arXiv 2026 | [Code](https://github.com/TencentARC/JiT-World) · [Project](https://volcverse.github.io/JiT-World/) · [LoRA](https://huggingface.co/TencentARC/JiT-World) |
+| **DONK** | [DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162) | Generates multiple player views from a shared editable state | arXiv 2026 | [Code](https://github.com/Enderfga/DONK) · [Project](https://enderfga.cn/DONK) · [Weights](https://huggingface.co/Enderfga/DONK) · [Demo](https://huggingface.co/spaces/Enderfga/DONK) |
+| **Claws** | [Cloning Atari Worlds: Learning Games in the Weights](https://arxiv.org/abs/2612.13841) | Discretizes each predicted Atari state to limit rollout drift | arXiv 2026 | [Code](https://github.com/sailab-ai/claws) · [Project](https://sailab.ai/cloning-atari-worlds/) · [Weights](https://github.com/sailab-ai/claws/releases/tag/v0.1.0) · [Play](https://sailab.ai/cloning-atari-worlds/play/) |
+| **DoomShift** | [DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?](https://arxiv.org/abs/2612.04225) | Measures adaptation to unseen maps with fixed game physics | arXiv 2026 | [Code](https://github.com/intelligent-control-lab/DoomShift) · [Project](https://intelligent-control-lab.github.io/DoomShift/) · [Data](https://huggingface.co/datasets/RohanNaga/doom-dense-arnold) · [Weights](https://huggingface.co/RohanNaga/doomdit-nexttic) |
 | **WM^MLLM** | [WM^MLLM: Turning MLLMs into World Models](https://arxiv.org/abs/2611.24193) | Checked edits update a persistent panorama | arXiv 2026 | [Code](https://github.com/ztMotaLee/WM_mllm) (partial) · [Project](https://ztmotalee.github.io/wmmllm/) |
 | **EvoWorld (Out-of-Sight)** | [EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models](https://arxiv.org/abs/2611.06748) | Explicit event reasoning drives off-screen world-state evolution | arXiv 2026 | [Data](https://huggingface.co/datasets/Tommy-Bie/EvoWorld-Data) |
 | **Fight World Model** | [Fight World Model: Customizable Combat through Visual Interaction Proxies](https://arxiv.org/abs/2610.40607) | Combat rules drive controllable visual state transitions | arXiv 2026 | [Repository](https://github.com/fight-world-model/FWM) (code pending) · [Project](https://fight-world-model.github.io/) |
@@ -134,7 +141,7 @@ Each paper has one primary collection. We select work that introduces a predicti
 | **World-in-Context** | [World-in-Context: Interactive Video World Modeling with In-Context Conditioning](https://arxiv.org/abs/2610.33169) | In-context view and action control for interactive video | arXiv 2026 | [Repository](https://github.com/aigc3d/World-in-Context) (code pending) · [Project](https://haroldchen19.github.io/WiC-site/) |
 | **WorldCast** | [WorldCast: Distributed Multiplayer World Models](https://arxiv.org/abs/2610.12412) | Shared states keep multiplayer worlds consistent | arXiv 2026 | [Code](https://github.com/Ziyang-Ye/WorldCast) · [Project](https://ziyang-ye.github.io/WorldCast-Page/) |
 | **Spatial Memory Intelligence** | [Spatial Memory Intelligence: Endowing World Models with Understanding-Driven Long-Term Memory](https://arxiv.org/abs/2610.02521) | Action-aware spatial memory for persistent worlds | arXiv 2026 | [Repository](https://github.com/xbyym/Spatial-Memory-Intelligence) (code pending) · [Project](https://spatial-memory-intelligence.github.io/) |
-| **SolarWM** | [SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](https://arxiv.org/abs/2609.02886) | Scalable interactive-world training from 1.43M clips | arXiv 2026 | [Code](https://github.com/Junchao-cs/SolarWM) · [Project](https://junchao-cs.github.io/SolarWM-Web/) · [Data](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) |
+| **SolarWM** | [SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](https://arxiv.org/abs/2609.02886) | Scalable interactive-world training from 1.43M clips | arXiv 2026 | [Code](https://github.com/Junchao-cs/SolarWM) · [Project](https://junchao-cs.github.io/SolarWM-Web/v1/index.html) · [Data](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) |
 | **LIVE** | [LIVE: Long-horizon Interactive Video World Modeling](https://arxiv.org/abs/2602.03747) | Forward–reverse cycles stabilize long video rollouts | ICML 2026 | [Code](https://github.com/Junchao-cs/LIVE) (partial) · [Project](https://junchao-cs.github.io/LIVE-demo/) |
 | **Memory Forcing** | [Memory Forcing: Spatio-Temporal Memory for Consistent Scene Generation on Minecraft](https://arxiv.org/abs/2510.03198) | Scene memory stabilizes revisited Minecraft views | NeurIPS 2026 | [Repository](https://github.com/Junchao-cs/Memory-Forcing) (code pending) · [Project](https://junchao-cs.github.io/MemoryForcing/) |
 | **Dreamer 4** | [Training Agents Inside of Scalable World Models](https://arxiv.org/abs/2509.24527) | Minecraft world simulation trains agents by imagination | arXiv 2025 | [Project](https://danijar.com/project/dreamer4/) |
@@ -148,10 +155,11 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Robotics & Embodied World Models
 
-**21 papers** · Robot-action-conditioned video, imagined state and model-based policies.
+**22 papers** · Robot-action-conditioned video, imagined state and model-based policies.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **DreamTamer** | [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | Reduces variation across seeds for the same robot action | arXiv 2026 | [Code](https://github.com/robbyant-research/DreamTamer) · [Project](https://robbyant-research.github.io/DreamTamer-projpage/) · [Adapters](https://huggingface.co/Robbyant-Research/DreamTamer) |
 | **Native LAM / PAWlicy** | [World Models as Native Latent Action Models](https://arxiv.org/abs/2611.30898) | Infers latent actions and predicts their visual effects | arXiv 2026 | [Repository](https://github.com/PAWTeam-EAI/native-lam) (code pending) · [Project](https://pawteam-eai.github.io/native-lam/) |
 | **FloMo** | [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://arxiv.org/abs/2611.05062) | 3D motion tokens transfer human-video priors to robot actions | arXiv 2026 | [Code](https://github.com/pairlab/flomo) · [Project](https://flomo-wam.github.io/) · [Weights](https://huggingface.co/shitijgovil/FloMo) |
 | **Gnomon4D** | [Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling](https://arxiv.org/abs/2611.02474) | 4D interaction motion guides where and when actions attend | arXiv 2026 | [Repository](https://github.com/Droliven/Gnomon4D) (code pending) · [Project](https://droliven.github.io/Gnomon4D/) |
@@ -178,10 +186,13 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Medical & Biological World Models
 
-**15 papers** · Patient, cell and molecular dynamics, with related biomedical predictive representation models.
+**18 papers** · Patient, cell and molecular dynamics, with related biomedical predictive representation models.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **SAFE / SurgVerse** | [Improving Counterfactual Action Faithfulness for Surgical World Models](https://arxiv.org/abs/2612.25474) | Tests whether surgical videos follow edited tool commands | arXiv 2026 | Not verified |
+| **SlipWM** | [SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy](https://arxiv.org/abs/2612.08226) | Predicts colonoscope tip motion under slip and stalls | arXiv 2026 | Not verified |
+| **Competing Event Models** | [Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do](https://arxiv.org/abs/2612.04199) | Models both the timing and choice of treatment | NeurIPS 2026 (accepted) | [Repository](https://github.com/rajesh-lab/competing-event-models) (code pending) |
 | **PatientWM** | [PatientWM: Towards Generalizable Clinical World Models via Unified Patient States](https://arxiv.org/abs/2610.17059) | Action-conditioned patient states for clinical forecasts | arXiv 2026 | — |
 | **JEPA-DNA** | [JEPA-DNA: Grounding Genomic Foundation Models through Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2602.17162) | Related representation: masked genomic embeddings | arXiv 2026 | [Code](https://github.com/NVIDIA-BioNeMo/JEPA-DNA) · [Weights](https://huggingface.co/collections/nvidia/jepa-dna) |
 | **Cell-JEPA** | [Cell-JEPA: Latent Representation Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2602.02093) | Related representation: partial-gene cell embeddings | arXiv 2026 | — |
@@ -202,10 +213,11 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Social & Multi-Agent World Models
 
-**6 papers** · Social-state transitions and related agent simulation systems.
+**7 papers** · Social-state transitions and related agent simulation systems.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **SocietyFold** | [SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model](https://arxiv.org/abs/2612.41259) | Uses group forecasts to select which users to simulate | arXiv 2026 | Not verified |
 | **ME-World** | [Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction](https://arxiv.org/abs/2610.12299) | Shared memory synchronizes action-conditioned multi-agent futures | arXiv 2026 | [Repository](https://github.com/cvlab-kaist/ME-World) (code pending) · [Project](https://cvlab-kaist.github.io/ME-World/) |
 | **Social World Models** | [Social World Models](https://arxiv.org/abs/2509.00559) | Predicts interpersonal actions and hidden social states | arXiv 2025 | — |
 | **SOTOPIA** | [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b3075b88e583a0e98d8b24338a613060-Abstract-Conference.html) | Interactive agent social evaluation environment | ICLR 2024 | [Code](https://github.com/sotopia-lab/sotopia) |
@@ -217,10 +229,11 @@ Each paper has one primary collection. We select work that introduces a predicti
 
 ## Physics, Weather & Scientific World Models
 
-**8 papers** · Physical and Earth-system dynamics, with related scientific predictive representation models.
+**9 papers** · Physical and Earth-system dynamics, with related scientific predictive representation models.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **PNEO** | [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](https://arxiv.org/abs/2612.40383) | Learns two-body collisions to simulate many deformable objects | ICLR 2027 (accepted) | Not verified |
 | **IEWM** | [Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning](https://arxiv.org/abs/2611.33764) | Forecasts temperature and occupancy for HVAC control | arXiv 2026 | Not verified |
 | **Aurora** | [A foundation model for the Earth system](https://www.nature.com/articles/s41586-025-09005-y) | Earth-system forecasting across weather and oceans | Nature 2025 | [Code](https://github.com/microsoft/aurora) · [Project](https://microsoft.github.io/aurora/) · [Weights](https://huggingface.co/microsoft/aurora) |
 | **NeuralGCM** | [Neural general circulation models for weather and climate](https://www.nature.com/articles/s41586-024-07744-y) | Differentiable climate and atmosphere dynamic simulation | Nature 2024 | [Code](https://github.com/google-research/neuralgcm) |
@@ -310,10 +323,11 @@ Autonomous driving is one application of world models, including generation, lat
 
 ### Driving: Generative & Explicit-State Models
 
-**27 papers** · RGB, LiDAR, occupancy and future-geometry driving worlds.
+**28 papers** · RGB, LiDAR, occupancy and future-geometry driving worlds.
 
 | Model | Paper | Key Idea | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **JoLI** | [JoLI: Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126) | Uses LiDAR supervision to improve future driving video | arXiv 2026 | [Code](https://github.com/valeoai/JoLI) · [Project](https://valeoai.github.io/JoLI/) · [Weights](https://huggingface.co/stephecw/JoLI) |
 | **InfraWorld** | [InfraWorld: Motion-Aware World Modeling for Roadside 4D Occupancy Forecasting](https://arxiv.org/abs/2610.14544) | Roadside BEV futures with persistent motion queries | arXiv 2026 | — |
 | **GeoWM** | [GeoWM: Efficient Direct World Modeling in Explicit Geometry](https://arxiv.org/abs/2610.07381) | Flow matching predicts future 3D geometry by horizon | arXiv 2026 | — |
 | **CoDrive** | [CoDrive: Cross-Vehicle World-Consistent Video Generation with Precise Trajectory Control for Cooperative Driving](https://arxiv.org/abs/2609.34749) | Shared coordinates align multi-vehicle video futures | arXiv 2026 | — |
@@ -461,10 +475,11 @@ Autonomous driving is one application of world models, including generation, lat
 
 ### Driving: Benchmarks & Simulation
 
-**6 papers** · Driving simulation and evaluation protocols.
+**7 papers** · Driving simulation and evaluation protocols.
 
 | Benchmark | Paper | Evaluation Focus | Venue | Resources |
 | --- | --- | --- | --- | --- |
+| **DriveVerse** | [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | Generates traffic conflicts for closed-loop driving tests | arXiv 2026 | [Code](https://github.com/young-tianyi/driveverse) (partial) · [Project](https://young-tianyi.github.io/driveverse/) · [Final90](https://huggingface.co/datasets/Young857/DriveVerse-Final90) |
 | **VehDyn** | [VehDyn: A Driving World Model Benchmark for Vehicle Dynamics](https://arxiv.org/abs/2609.33264) | Tests driving visual quality versus vehicle dynamics | arXiv 2026 | — |
 | **WorldLens** | [WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World](https://arxiv.org/abs/2512.10958) | Benchmarks visual, geometric and action fidelity | [CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/papers/Liang_WorldLens_Full-Spectrum_Evaluations_of_Driving_World_Models_in_Real_World_CVPR_2026_paper.pdf) | [Code](https://github.com/worldbench/WorldLens) · [Project](https://worldbench.github.io/worldlens) |
 | **NAVSIM v2** | [Pseudo-Simulation for Autonomous Driving](https://arxiv.org/abs/2506.04218) | Perturbed-future pseudo-simulation tests recovery | CoRL 2025 | [Code](https://github.com/autonomousvision/navsim) |
@@ -509,6 +524,7 @@ Official project/industry releases here are not counted as scholarly publication
 
 ## Recent Updates
 
+- **2026-12-29:** Added 15 papers, including SolarWM-Lite for scene memory, DONK for multiplayer simulation, DreamTamer for robot actions and DriveVerse for driving tests. Nine include released code.
 - **2026-12-02:** Added WorldPhy for robot video evaluation, Native LAM / PAWlicy for latent action modeling, and IEWM for indoor climate control.
 - **2026-11-23:** Added WM^MLLM as a persistent interactive scene system with partial code and listed Med-BEAM with its company-reported clinical action benchmark.
 - **2026-11-19:** Retained Cell-JEPA, JEPA-DNA, AD-L-JEPA and FusDreamer as related representation or fusion references, with their roles identified in the tables. Removed Mask Forcing and VideoRAE, which focus on general video-generation infrastructure.
